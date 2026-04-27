@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+bun.lockb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime
+/data/
+
+# Internal docs (local only, not shipped with template)
+/internal/
+
+# Test results (generated, not shipped)
+tests/results/
+
+# Local dev config
+CLAUDE.md
+.claude/
+
+# Playwright
+.playwright-cli/

@@ -1,0 +1,53 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "/data/workspace",
+      "blockStreamingDefault": "on",
+      "blockStreamingBreak": "text_end",
+      "blockStreamingChunk": {
+        "minChars": 400,
+        "maxChars": 1200,
+        "breakPreference": "paragraph"
+      },
+      "blockStreamingCoalesce": {
+        "idleMs": 1500
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "streaming": "off"
+    }
+  },
+  "messages": {
+    "removeAckAfterReply": true
+  },
+  "tools": {
+    "allow": ["read", "write", "edit", "apply_patch", "memory_get", "memory_search", "web_search", "web_fetch", "exec", "cron", "image"],
+    "deny": ["process", "browser", "nodes", "gateway", "agents_list", "sessions_spawn"],
+    "elevated": {
+      "enabled": false
+    },
+    "exec": {
+      "host": "gateway",
+      "security": "allowlist",
+      "ask": "off"
+    },
+    "fs": {
+      "workspaceOnly": true
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "gateway": {
+    "bind": "loopback",
+    "auth": {
+      "mode": "token"
+    }
+  },
+  "logging": {
+    "redactSensitive": "tools",
+    "consoleLevel": "warn"
+  }
+}

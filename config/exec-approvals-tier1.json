@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "agents": {
+    "main": {
+      "security": "allowlist",
+      "ask": "off",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "tier1-ls-usr",
+          "pattern": "/usr/bin/ls",
+          "lastUsedCommand": "ls"
+        },
+        {
+          "id": "tier1-ls-bin",
+          "pattern": "/bin/ls",
+          "lastUsedCommand": "ls"
+        },
+        {
+          "id": "tier1-find",
+          "pattern": "/usr/bin/find",
+          "lastUsedCommand": "find"
+        },
+        {
+          "id": "tier1-wc",
+          "pattern": "/usr/bin/wc",
+          "lastUsedCommand": "wc"
+        },
+        {
+          "id": "tier1-sort",
+          "pattern": "/usr/bin/sort",
+          "lastUsedCommand": "sort"
+        },
+        {
+          "id": "tier1-uniq",
+          "pattern": "/usr/bin/uniq",
+          "lastUsedCommand": "uniq"
+        },
+        {
+          "id": "tier1-git",
+          "pattern": "/usr/bin/git",
+          "lastUsedCommand": "git"
+        }
+      ]
+    }
+  }
+}
